@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ResumeFit",
+  "version": "1.3.1",
+  "minimum_chrome_version": "138",
+  "description": "Tailor a resume to a job posting, review keyword matches and save a PDF on your device.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "sidePanel",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "Open ResumeFit for this job"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  }
+}
